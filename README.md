@@ -20,4 +20,6 @@ The main goal is to study how factors such as file size, polygon count, object c
 - Python
 - USDZ / AR Quick Look
 - iPhone 16 Pro
+- iPad Pro 12.9-inch (4th generation, 2020)
+- MacBook Pro (M5 Max)
 - GitHub for version control and documentation
